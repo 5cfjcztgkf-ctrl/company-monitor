@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T00:23:57+08:00",
+  "last_updated": "2026-12-16T04:55:38+08:00",
   "companies": [
     "华为",
     "长鑫存储"
@@ -32,9 +32,9 @@
         "status": "scheduled",
         "events": [
           {
-            "date": "2025-11-15",
-            "time": "10:54",
-            "venue": "北京市朝阳区北苑路北美国际商务中心",
+            "date": "2026-01-24",
+            "time": "17:34",
+            "venue": "科锐国际_招聘",
             "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E5%8D%8E%E4%B8%AD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6",
             "source_label": "牛客网",
             "type": "宣讲会",
@@ -43,8 +43,18 @@
         ]
       },
       "cxmt": {
-        "status": "not_found",
-        "events": []
+        "status": "scheduled",
+        "events": [
+          {
+            "date": "2026-01-24",
+            "time": "17:34",
+            "venue": "科锐国际_招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E5%8D%8E%E4%B8%AD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 长鑫存储 华中科技大学 宣讲会"
+          }
+        ]
       }
     },
     {
@@ -55,8 +65,18 @@
       "presentation_search_url": "https://www.xsjy.whu.edu.cn/search?keyword=",
       "wechat_account": "武大就业",
       "huawei": {
-        "status": "not_found",
-        "events": []
+        "status": "scheduled",
+        "events": [
+          {
+            "date": "2026-01-24",
+            "time": "17:34",
+            "venue": "科锐国际_招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 武汉大学 宣讲会"
+          }
+        ]
       },
       "cxmt": {
         "status": "not_found",
@@ -71,8 +91,27 @@
       "presentation_search_url": "https://scc.whut.edu.cn/search?keyword=",
       "wechat_account": "武汉理工大学学生就业指导中心",
       "huawei": {
-        "status": "not_found",
-        "events": []
+        "status": "scheduled",
+        "events": [
+          {
+            "date": "2025-05-13",
+            "time": "16:09",
+            "venue": "在图书馆",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E6%AD%A6%E6%B1%89%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 武汉理工大学 宣讲会"
+          },
+          {
+            "date": "2026-03-16",
+            "time": "16:09",
+            "venue": "在图书馆",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E6%AD%A6%E6%B1%89%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 武汉理工大学 宣讲会"
+          }
+        ]
       },
       "cxmt": {
         "status": "not_found",
@@ -87,8 +126,27 @@
       "presentation_search_url": "https://cug.91wllm.cn/teachin",
       "wechat_account": "地大云就业",
       "huawei": {
-        "status": "not_found",
-        "events": []
+        "status": "scheduled",
+        "events": [
+          {
+            "date": "2025-05-13",
+            "time": "16:09",
+            "venue": "在图书馆",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E4%B8%AD%E5%9B%BD%E5%9C%B0%E8%B4%A8%E5%A4%A7%E5%AD%A6%EF%BC%88%E6%AD%A6%E6%B1%89%EF%BC%89",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 中国地质大学（武汉） 宣讲会"
+          },
+          {
+            "date": "2026-03-16",
+            "time": "16:09",
+            "venue": "在图书馆",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E4%B8%AD%E5%9B%BD%E5%9C%B0%E8%B4%A8%E5%A4%A7%E5%AD%A6%EF%BC%88%E6%AD%A6%E6%B1%89%EF%BC%89",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 中国地质大学（武汉） 宣讲会"
+          }
+        ]
       },
       "cxmt": {
         "status": "not_found",
@@ -142,27 +200,8 @@
         ]
       },
       "cxmt": {
-        "status": "scheduled",
-        "events": [
-          {
-            "date": "2025-01-17",
-            "time": "15:39",
-            "venue": "华为OD招聘",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 长鑫存储 南开大学 宣讲会"
-          },
-          {
-            "date": "2025-07-25",
-            "time": "15:39",
-            "venue": "华为OD招聘",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 长鑫存储 南开大学 宣讲会"
-          }
-        ]
+        "status": "not_found",
+        "events": []
       }
     },
     {
@@ -173,8 +212,27 @@
       "presentation_search_url": "https://jdjyw.jlu.edu.cn/portal/recruit",
       "wechat_account": "吉大就业创业",
       "huawei": {
-        "status": "not_found",
-        "events": []
+        "status": "scheduled",
+        "events": [
+          {
+            "date": "2025-01-17",
+            "time": "15:39",
+            "venue": "华为OD招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 吉林大学 宣讲会"
+          },
+          {
+            "date": "2025-07-25",
+            "time": "15:39",
+            "venue": "华为OD招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E5%90%89%E6%9E%97%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 吉林大学 宣讲会"
+          }
+        ]
       },
       "cxmt": {
         "status": "not_found",
@@ -221,27 +279,8 @@
       "presentation_search_url": "https://jyzx.scut.edu.cn/home/recruitList",
       "wechat_account": "华南理工大学学生就业指导中心",
       "huawei": {
-        "status": "scheduled",
-        "events": [
-          {
-            "date": "2025-03-05",
-            "time": "13:46",
-            "venue": "上海练秋湖研发中心",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E5%8D%8E%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 华为 华南理工大学 宣讲会"
-          },
-          {
-            "date": "2026-03-15",
-            "time": "13:46",
-            "venue": "上海练秋湖研发中心",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E5%8D%8E%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 华为 华南理工大学 宣讲会"
-          }
-        ]
+        "status": "not_found",
+        "events": []
       },
       "cxmt": {
         "status": "not_found",
@@ -270,8 +309,18 @@
         ]
       },
       "cxmt": {
-        "status": "not_found",
-        "events": []
+        "status": "scheduled",
+        "events": [
+          {
+            "date": "2025-10-22",
+            "time": "01:01",
+            "venue": "在招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E4%B8%AD%E5%8D%97%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 长鑫存储 中南大学 宣讲会"
+          }
+        ]
       }
     },
     {
@@ -285,18 +334,9 @@
         "status": "scheduled",
         "events": [
           {
-            "date": "2025-05-21",
-            "time": "17:56",
-            "venue": "华为OD招聘",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 华为 电子科技大学 宣讲会"
-          },
-          {
-            "date": "2025-12-19",
-            "time": "17:56",
-            "venue": "华为OD招聘",
+            "date": "2025-10-22",
+            "time": "01:01",
+            "venue": "在招聘",
             "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6",
             "source_label": "牛客网",
             "type": "宣讲会",
@@ -308,18 +348,9 @@
         "status": "scheduled",
         "events": [
           {
-            "date": "2025-05-21",
-            "time": "17:56",
-            "venue": "华为OD招聘",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 长鑫存储 电子科技大学 宣讲会"
-          },
-          {
-            "date": "2025-12-19",
-            "time": "17:56",
-            "venue": "华为OD招聘",
+            "date": "2025-11-09",
+            "time": "11:32",
+            "venue": "联发科等一批半导体企业在合肥设立了研发中心",
             "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6",
             "source_label": "牛客网",
             "type": "宣讲会",
@@ -336,42 +367,14 @@
       "presentation_search_url": "https://career.shanghaitech.edu.cn/jyxx",
       "wechat_account": "上科大学生生涯与就业指导中心",
       "huawei": {
-        "status": "scheduled",
-        "events": [
-          {
-            "date": "2025-07-24",
-            "time": "09:20",
-            "venue": "麦当劳中国科技研发中心",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 华为 上海科技大学 宣讲会"
-          },
-          {
-            "date": "2025-11-09",
-            "time": "09:20",
-            "venue": "麦当劳中国科技研发中心",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 华为 上海科技大学 宣讲会"
-          }
-        ]
+        "status": "not_found",
+        "events": []
       },
       "cxmt": {
         "status": "scheduled",
         "events": [
           {
             "date": "2025-11-09",
-            "time": "11:32",
-            "venue": "联发科等一批半导体企业在合肥设立了研发中心",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 长鑫存储 上海科技大学 宣讲会"
-          },
-          {
-            "date": "2026-06-21",
             "time": "11:32",
             "venue": "联发科等一批半导体企业在合肥设立了研发中心",
             "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6",
@@ -393,18 +396,18 @@
         "status": "scheduled",
         "events": [
           {
-            "date": "2025-11-09",
-            "time": "11:32",
-            "venue": "联发科等一批半导体企业在合肥设立了研发中心",
+            "date": "2025-03-17",
+            "time": "15:24",
+            "venue": "在招聘",
             "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6",
             "source_label": "牛客网",
             "type": "宣讲会",
             "notes": "[牛客] 华为 西安交通大学 宣讲会"
           },
           {
-            "date": "2026-06-21",
-            "time": "11:32",
-            "venue": "联发科等一批半导体企业在合肥设立了研发中心",
+            "date": "2025-05-13",
+            "time": "15:24",
+            "venue": "在招聘",
             "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6",
             "source_label": "牛客网",
             "type": "宣讲会",
@@ -413,8 +416,27 @@
         ]
       },
       "cxmt": {
-        "status": "not_found",
-        "events": []
+        "status": "scheduled",
+        "events": [
+          {
+            "date": "2025-03-17",
+            "time": "15:24",
+            "venue": "在招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 长鑫存储 西安交通大学 宣讲会"
+          },
+          {
+            "date": "2025-05-13",
+            "time": "15:24",
+            "venue": "在招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E8%A5%BF%E5%AE%89%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 长鑫存储 西安交通大学 宣讲会"
+          }
+        ]
       }
     },
     {
@@ -425,8 +447,27 @@
       "presentation_search_url": "https://job.xidian.edu.cn/notice",
       "wechat_account": "西电科大就业指导服务中心",
       "huawei": {
-        "status": "not_found",
-        "events": []
+        "status": "scheduled",
+        "events": [
+          {
+            "date": "2025-03-17",
+            "time": "15:24",
+            "venue": "在招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E8%A5%BF%E5%AE%89%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 西安电子科技大学 宣讲会"
+          },
+          {
+            "date": "2025-05-13",
+            "time": "15:24",
+            "venue": "在招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E8%A5%BF%E5%AE%89%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 西安电子科技大学 宣讲会"
+          }
+        ]
       },
       "cxmt": {
         "status": "scheduled",
@@ -535,8 +576,18 @@
         ]
       },
       "cxmt": {
-        "status": "not_found",
-        "events": []
+        "status": "scheduled",
+        "events": [
+          {
+            "date": "2025-11-09",
+            "time": "22:29",
+            "venue": "联发科等一批半导体企业在合肥设立了研发中心",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 长鑫存储 清华大学 宣讲会"
+          }
+        ]
       }
     },
     {
@@ -551,8 +602,17 @@
         "events": [
           {
             "date": "2025-03-25",
-            "time": "02:51",
-            "venue": "国家高性能计算中心",
+            "time": "17:01",
+            "venue": "浪潮软件股份有限公司_人工智能创新中心",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 中国科学院大学 宣讲会"
+          },
+          {
+            "date": "2026-07-28",
+            "time": "17:01",
+            "venue": "浪潮软件股份有限公司_人工智能创新中心",
             "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6",
             "source_label": "牛客网",
             "type": "宣讲会",
@@ -565,8 +625,17 @@
         "events": [
           {
             "date": "2025-03-25",
-            "time": "02:51",
-            "venue": "国家高性能计算中心",
+            "time": "17:01",
+            "venue": "浪潮软件股份有限公司_人工智能创新中心",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 长鑫存储 中国科学院大学 宣讲会"
+          },
+          {
+            "date": "2026-07-28",
+            "time": "17:01",
+            "venue": "浪潮软件股份有限公司_人工智能创新中心",
             "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6",
             "source_label": "牛客网",
             "type": "宣讲会",
@@ -586,18 +655,18 @@
         "status": "scheduled",
         "events": [
           {
-            "date": "2025-04-21",
-            "time": "13:14",
-            "venue": "英杰交流中心",
+            "date": "2025-03-25",
+            "time": "17:01",
+            "venue": "浪潮软件股份有限公司_人工智能创新中心",
             "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E5%A4%8D%E6%97%A6%E5%A4%A7%E5%AD%A6",
             "source_label": "牛客网",
             "type": "宣讲会",
             "notes": "[牛客] 华为 复旦大学 宣讲会"
           },
           {
-            "date": "2026-06-28",
-            "time": "13:14",
-            "venue": "英杰交流中心",
+            "date": "2026-07-28",
+            "time": "17:01",
+            "venue": "浪潮软件股份有限公司_人工智能创新中心",
             "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E5%A4%8D%E6%97%A6%E5%A4%A7%E5%AD%A6",
             "source_label": "牛客网",
             "type": "宣讲会",
@@ -606,27 +675,8 @@
         ]
       },
       "cxmt": {
-        "status": "scheduled",
-        "events": [
-          {
-            "date": "2025-04-21",
-            "time": "13:14",
-            "venue": "英杰交流中心",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E5%A4%8D%E6%97%A6%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 长鑫存储 复旦大学 宣讲会"
-          },
-          {
-            "date": "2026-06-28",
-            "time": "13:14",
-            "venue": "英杰交流中心",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E5%A4%8D%E6%97%A6%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 长鑫存储 复旦大学 宣讲会"
-          }
-        ]
+        "status": "not_found",
+        "events": []
       }
     },
     {
@@ -637,50 +687,12 @@
       "presentation_search_url": "https://www.job.sjtu.edu.cn/eweb/jygl/zpfw.so",
       "wechat_account": "交大就业",
       "huawei": {
-        "status": "scheduled",
-        "events": [
-          {
-            "date": "2025-07-24",
-            "time": "20:38",
-            "venue": "西北铁路系统招聘",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 华为 上海交通大学 宣讲会"
-          },
-          {
-            "date": "2025-09-23",
-            "time": "20:38",
-            "venue": "西北铁路系统招聘",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 华为 上海交通大学 宣讲会"
-          }
-        ]
+        "status": "not_found",
+        "events": []
       },
       "cxmt": {
-        "status": "scheduled",
-        "events": [
-          {
-            "date": "2025-07-24",
-            "time": "20:38",
-            "venue": "西北铁路系统招聘",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 长鑫存储 上海交通大学 宣讲会"
-          },
-          {
-            "date": "2025-09-23",
-            "time": "20:38",
-            "venue": "西北铁路系统招聘",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 长鑫存储 上海交通大学 宣讲会"
-          }
-        ]
+        "status": "not_found",
+        "events": []
       }
     },
     {
@@ -691,8 +703,18 @@
       "presentation_search_url": "https://jy.xmu.edu.cn/teachin",
       "wechat_account": "厦大就业",
       "huawei": {
-        "status": "not_found",
-        "events": []
+        "status": "scheduled",
+        "events": [
+          {
+            "date": "2025-10-26",
+            "time": "00:05",
+            "venue": "牛客在线求职答疑中心",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E5%8E%A6%E9%97%A8%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 厦门大学 宣讲会"
+          }
+        ]
       },
       "cxmt": {
         "status": "not_found",
@@ -711,18 +733,8 @@
         "events": []
       },
       "cxmt": {
-        "status": "scheduled",
-        "events": [
-          {
-            "date": "2025-02-20",
-            "time": "12:14",
-            "venue": "北京市朝阳区北苑路北美国际商务中心",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E9%83%91%E5%B7%9E%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 长鑫存储 郑州大学 宣讲会"
-          }
-        ]
+        "status": "not_found",
+        "events": []
       }
     },
     {
@@ -753,18 +765,8 @@
         "events": []
       },
       "cxmt": {
-        "status": "scheduled",
-        "events": [
-          {
-            "date": "2025-11-12",
-            "time": "14:13",
-            "venue": "从招聘",
-            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E4%B8%9C%E5%8D%97%E5%A4%A7%E5%AD%A6",
-            "source_label": "牛客网",
-            "type": "宣讲会",
-            "notes": "[牛客] 长鑫存储 东南大学 宣讲会"
-          }
-        ]
+        "status": "not_found",
+        "events": []
       }
     },
     {
@@ -775,12 +777,50 @@
       "presentation_search_url": "https://www.career.zju.edu.cn/jyxt/jygz/new/newsList",
       "wechat_account": "浙大就业",
       "huawei": {
-        "status": "not_found",
-        "events": []
+        "status": "scheduled",
+        "events": [
+          {
+            "date": "2025-03-22",
+            "time": "16:01",
+            "venue": "了解到华为od招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 浙江大学 宣讲会"
+          },
+          {
+            "date": "2025-08-19",
+            "time": "16:01",
+            "venue": "了解到华为od招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 浙江大学 宣讲会"
+          }
+        ]
       },
       "cxmt": {
-        "status": "not_found",
-        "events": []
+        "status": "scheduled",
+        "events": [
+          {
+            "date": "2025-03-22",
+            "time": "16:01",
+            "venue": "了解到华为od招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 长鑫存储 浙江大学 宣讲会"
+          },
+          {
+            "date": "2025-08-19",
+            "time": "16:01",
+            "venue": "了解到华为od招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8%20%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 长鑫存储 浙江大学 宣讲会"
+          }
+        ]
       }
     },
     {
@@ -794,9 +834,18 @@
         "status": "scheduled",
         "events": [
           {
-            "date": "2025-08-05",
-            "time": "01:32",
-            "venue": "数据中心",
+            "date": "2025-03-22",
+            "time": "16:01",
+            "venue": "了解到华为od招聘",
+            "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E9%87%8D%E5%BA%86%E5%A4%A7%E5%AD%A6",
+            "source_label": "牛客网",
+            "type": "宣讲会",
+            "notes": "[牛客] 华为 重庆大学 宣讲会"
+          },
+          {
+            "date": "2025-08-19",
+            "time": "16:01",
+            "venue": "了解到华为od招聘",
             "source_url": "https://www.nowcoder.com/search?type=post&query=%E5%8D%8E%E4%B8%BA%20%E9%87%8D%E5%BA%86%E5%A4%A7%E5%AD%A6",
             "source_label": "牛客网",
             "type": "宣讲会",
